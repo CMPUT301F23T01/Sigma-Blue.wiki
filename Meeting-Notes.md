@@ -84,24 +84,24 @@ Make classes that interact with each other nest in a way that is developer frien
 - Much of the work was not parallelize
 - Also plan for the people’s schedule.
 
-Sprint Planning Meeting
+# Sprint Planning Meeting
 
-# Things to get done
+## Things to get done
 
-## High priority
+### High priority
 - The rest of the app
 - Sorting/filtering
 - Camera stuff
 - Taking pictures / and scanner
 - Testing
 
-## Lower priority
+### Lower priority
 - Deleting tags
 - Deleting accounts
 - Make ui better
 - Clean up code (follow actual oop)
 - Documentation
 
-# Timeline
+## Timeline
 - Have 2 weeks to have it done
 
