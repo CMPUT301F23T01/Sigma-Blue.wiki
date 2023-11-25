@@ -74,43 +74,49 @@
 
 # Meeting Minutes (10/29/2023)
 
-## Yunyang
-### What he did
+**Yunyang**
+
+What he did:
+
  - Item class.
  - First version is done. constructor is built on the entire required attributes.
  - No images yet
-### What he will be doing
+
+What he will be doing:
+
  - Implement the comparable interface for Item class.
  - Delete function for item.
-### What he is blocked on
+
+What he is blocked on:
+
  - Nothing
 
-## Eric
-### What he did
+**Eric**
+What he did:
  - Not much done yet
  - Adding and Edit tag fragment.
  - Not sure about custom xml.
-### What he will be doing
+What he will be doing:
  - More add/edit tag fragment.
-### What he is blocked on
+What he is blocked on:
  - Nothing
 
-## Ben
-### What he did
+**Ben**
+What he did:
  - Haven't been able to work on anything yet
  - Will design the initial item class
-### What he will be doing
+What he will be doing:
  - Add/edit fragment
-### What he is blocked on
+What he is blocked on:
  - Midterms
 
-## Nikolai
-### What he did
+**Nikolai**
+What he did:
  - Made tag class, along with associated classes
-### What he will be doing
+What he will be doing:
  - No plans for now.
  - Looking for other tickets.
-### What he is blocked on
+What he is blocked on:
  - Blocked on pull request.
 
 ## Josh
