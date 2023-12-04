@@ -179,4 +179,4 @@ The course load
 ## Yunyang
 | Done | Planned | Blocked |
 | --- | --- | --- |
-| Added delete photo function. Did a revision for the backend. Not sure if backend for photo is robust enough. Doing some UI tests as well. A cluster of user stories have been tested through the UI. | No plan | Not blocked on anything |
+| Added delete photo function. Did a revision for the backend. Not sure if backend for photo is robust enough. Doing some UI tests as well. A cluster of user stories have been tested through the UI. | No plan, can't work on the project. | Not blocked on anything |
