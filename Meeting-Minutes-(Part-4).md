@@ -148,33 +148,31 @@ The course load
 
 - There is a container that lets you swap layouts inside of it. This is called the view switcher container.
 
-2023-12-03 Scrum
-Bach
+# 2023-12-03 Scrum
+
+## Bach
 | Done | Planned | Blocked |
 | --- | --- | --- |
 | Fixed a unit test. Accounts entity. Method coverage. | Write unit tests for other things | Blocked on personal emergency |
 
-Nikolai
+## Nikolai
 | Done | Planned | Blocked |
 | --- | --- | --- |
 | Some PR got through, and the new ones are done as well. All PRs have been pushed through. | Will chat with ben about the status of tags filter and search | Blocked on nothing |
 
-Ben
+## Ben
+
+## Eric
 | Done | Planned | Blocked |
 | --- | --- | --- |
 | Not have made much progress on the test.|  Gonna update the uml, and do db testing | Not blocked on anything |
 
-Eric
-| Done | Planned | Blocked |
-| --- | --- | --- |
-| Not have made much progress on the test.|  Gonna update the uml, and do db testing | Not blocked on anything |
-
-Josh
+## Josh
 | Done | Planned | Blocked |
 | --- | --- | --- |
 | Over weekend, prepping for presentation. Has a plan in a google doc. All that was done. Planning to finish up the prep for presentation | Planning to do testing first. Wants to make two small changes. Wants to change one UI change. Want to add a date and description to the item sort by | Not blocked on anything |
 
-Yunyang
+## Yunyang
 | Done | Planned | Blocked |
 | --- | --- | --- |
 | Added delete photo function. Did a revision for the backend. Not sure if backend for photo is robust enough. Doing some UI tests as well. A cluster of user stories have been tested through the UI. | No plan | Not blocked on anything |
