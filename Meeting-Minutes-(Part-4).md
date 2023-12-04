@@ -162,6 +162,10 @@ The course load
 
 ## Ben
 
+| Status |
+| --- |
+| Not present, but has picked up work related to Tags |
+
 ## Eric
 | Done | Planned | Blocked |
 | --- | --- | --- |
