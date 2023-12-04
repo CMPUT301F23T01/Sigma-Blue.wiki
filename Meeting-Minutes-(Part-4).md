@@ -148,6 +148,67 @@ The course load
 
 - There is a container that lets you swap layouts inside of it. This is called the view switcher container.
 
+# 2023-12-01
+
+## Bach
+Did:
+    Unit tests for item and tag
+    Minor refactoring
+Plan:
+    Work on more unit tests (is busy, will not have much time)
+Block:
+    none
+
+## Ben
+Did:
+    Huge UI changes
+    Integrate backend and UI
+Plan:
+    Tag search
+    Brush up search/filter UI (might not have)
+Block:
+    time
+
+## Eric
+Did:
+    Did some PR review
+    Updated Readme
+Plan:
+    testing 
+    UML
+Block:
+    None
+
+## Josh
+Did
+    confirm/delete menu
+    Some doc
+Plan:
+    Finished confirm/delete
+    testing 
+Block:
+    none
+
+## Yunyang
+Did
+    Struggled with espresso
+Plan
+    Delete images
+    Ui testing (if time)
+Block
+    None
+
+## Nikolai
+Did:
+    Bug fixes
+    New search feature
+    Tag colour picker
+    Logout and account delete buttons
+    Password hashing
+    Refactors
+Plan:
+    CRC if needed
+
 # 2023-12-03 Scrum
 
 ## Bach
